@@ -45,6 +45,12 @@
             'href' => route('admin.support-tickets.index'),
             'active' => request()->routeIs('admin.support-tickets.*'),
         ],
+        [
+            'name' => 'Citas',
+            'icon' => 'fa-solid fa-calendar-check',
+            'href' => route('admin.appointments.index'),
+            'active' => request()->routeIs('admin.appointments.*'),
+        ],
     ];
 @endphp
 

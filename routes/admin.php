@@ -22,3 +22,7 @@ Route::resource('doctors', DoctorController::class);
 
 // Support ticket management
 Route::resource('support-tickets', SupportTicketController::class)->except(['create', 'store', 'edit', 'update']);
+
+//Appointment management
+Route::get('appointments/{appointment}/consult', [\App\Http\Controllers\Admin\AppointmentController::class, 'consult'])->name('appointments.consult');
+Route::resource('appointments', \App\Http\Controllers\Admin\AppointmentController::class);
